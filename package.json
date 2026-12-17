@@ -30,7 +30,7 @@
     "@wdio/tauri-plugin": "1.5.1",
     "@wdio/tauri-service": "1.5.1",
     "typescript": "~6.0.3",
-    "vite": "^8.0.16",
+    "vite": "^8.4.4",
     "webdriverio": "^9"
   }
 }
